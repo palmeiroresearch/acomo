@@ -1,24 +1,24 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-04T03:43:56Z",
+  "generated_at": "2026-12-04T13:49:44Z",
   "informal": {
     "source": "cubadivisas",
     "label": "cubadivisas.com",
     "source_url": "https://cubadivisas.com/",
-    "updated_at": "2026-12-04T03:43:56Z",
+    "updated_at": "2026-12-04T13:49:44Z",
     "attempted": [
       "cubadivisas:ok"
     ],
     "rates": {
       "CAD": {
         "cup": 630.2,
-        "change": 3.3,
+        "change": 3.31,
         "change_pct": 0.53
       },
       "CLA": {
-        "cup": 911.15,
-        "change": 1.91,
-        "change_pct": 0.21
+        "cup": 912.16,
+        "change": 0.31,
+        "change_pct": 0.03
       },
       "EUR": {
         "cup": 1020.0,
@@ -26,9 +26,9 @@
         "change_pct": -0.97
       },
       "MLC": {
-        "cup": 182.11,
-        "change": -156.4,
-        "change_pct": -46.2
+        "cup": 181.66,
+        "change": -155.95,
+        "change_pct": -46.19
       },
       "USD": {
         "cup": 980.0,
@@ -36,9 +36,9 @@
         "change_pct": null
       },
       "ZELLE": {
-        "cup": 995.0,
-        "change": 8.22,
-        "change_pct": 0.83
+        "cup": 991.04,
+        "change": 8.79,
+        "change_pct": 0.89
       }
     }
   },
@@ -47,31 +47,31 @@
     "source_url": "https://www.bc.gob.cu/tasas-de-cambio",
     "label": "Banco Central de Cuba",
     "segment": "III",
-    "updated_at": "2026-12-03T00:00:00.000Z",
+    "updated_at": "2026-12-04T00:00:00.000Z",
     "rates": {
       "CAD": {
-        "cup": 628.43
+        "cup": 631.17
       },
       "CHF": {
-        "cup": 1052.94
+        "cup": 1060.31
       },
       "CNY": {
-        "cup": 134.21
+        "cup": 135.3
       },
       "EUR": {
-        "cup": 970.35
+        "cup": 974.16
       },
       "GBP": {
-        "cup": 1164.35
+        "cup": 1168.28
       },
       "MXN": {
-        "cup": 45.52
+        "cup": 45.88
       },
       "RUB": {
-        "cup": 10.76
+        "cup": 10.86
       },
       "USD": {
-        "cup": 894.0
+        "cup": 901.0
       }
     }
   }
