@@ -1,24 +1,24 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-05T03:13:28Z",
+  "generated_at": "2026-12-05T12:21:05Z",
   "informal": {
     "source": "cubadivisas",
     "label": "cubadivisas.com",
     "source_url": "https://cubadivisas.com/",
-    "updated_at": "2026-12-05T03:13:27Z",
+    "updated_at": "2026-12-05T12:21:05Z",
     "attempted": [
       "cubadivisas:ok"
     ],
     "rates": {
       "CAD": {
-        "cup": 631.3,
-        "change": -0.45,
-        "change_pct": -0.07
+        "cup": 631.2,
+        "change": -0.4,
+        "change_pct": -0.06
       },
       "CLA": {
-        "cup": 913.03,
-        "change": 2.57,
-        "change_pct": 0.28
+        "cup": 915.22,
+        "change": 1.59,
+        "change_pct": 0.17
       },
       "EUR": {
         "cup": 1020.0,
@@ -26,9 +26,9 @@
         "change_pct": null
       },
       "MLC": {
-        "cup": 104.93,
-        "change": -79.21,
-        "change_pct": -43.02
+        "cup": 103.69,
+        "change": -77.97,
+        "change_pct": -42.92
       },
       "USD": {
         "cup": 980.0,
@@ -36,9 +36,9 @@
         "change_pct": null
       },
       "ZELLE": {
-        "cup": 988.34,
-        "change": -0.25,
-        "change_pct": -0.03
+        "cup": 989.98,
+        "change": -1.09,
+        "change_pct": -0.11
       }
     }
   },
@@ -47,31 +47,31 @@
     "source_url": "https://www.bc.gob.cu/tasas-de-cambio",
     "label": "Banco Central de Cuba",
     "segment": "III",
-    "updated_at": "2026-12-04T00:00:00.000Z",
+    "updated_at": "2026-12-05T00:00:00.000Z",
     "rates": {
       "CAD": {
-        "cup": 631.17
+        "cup": 635.03
       },
       "CHF": {
-        "cup": 1060.31
+        "cup": 1060.95
       },
       "CNY": {
-        "cup": 135.3
+        "cup": 135.82
       },
       "EUR": {
-        "cup": 974.16
+        "cup": 978.57
       },
       "GBP": {
-        "cup": 1168.28
+        "cup": 1173.36
       },
       "MXN": {
-        "cup": 45.88
+        "cup": 45.75
       },
       "RUB": {
-        "cup": 10.86
+        "cup": 10.91
       },
       "USD": {
-        "cup": 901.0
+        "cup": 906.0
       }
     }
   }
