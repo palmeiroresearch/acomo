@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-09T18:12:28Z",
+  "generated_at": "2026-12-10T07:46:26Z",
   "informal": {
     "source": "cubadivisas",
     "label": "cubadivisas.com",
     "source_url": "https://cubadivisas.com/",
-    "updated_at": "2026-12-09T18:12:27Z",
+    "updated_at": "2026-12-10T07:46:26Z",
     "attempted": [
       "cubadivisas:ok"
     ],
@@ -47,28 +47,28 @@
     "source_url": "https://www.bc.gob.cu/tasas-de-cambio",
     "label": "Banco Central de Cuba",
     "segment": "III",
-    "updated_at": "2026-12-09T00:00:00.000Z",
+    "updated_at": "2026-12-10T00:00:00.000Z",
     "rates": {
       "CAD": {
-        "cup": 638.2
+        "cup": 637.17
       },
       "CHF": {
-        "cup": 1064.38
+        "cup": 1066.25
       },
       "CNY": {
         "cup": 136.49
       },
       "EUR": {
-        "cup": 988.43
+        "cup": 990.53
       },
       "GBP": {
-        "cup": 1183.25
+        "cup": 1188.22
       },
       "MXN": {
-        "cup": 46.19
+        "cup": 46.11
       },
       "RUB": {
-        "cup": 11.13
+        "cup": 11.11
       },
       "USD": {
         "cup": 911.0
