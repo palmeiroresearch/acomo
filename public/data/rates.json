@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-10T07:46:26Z",
+  "generated_at": "2026-12-11T00:52:43Z",
   "informal": {
     "source": "cubadivisas",
     "label": "cubadivisas.com",
     "source_url": "https://cubadivisas.com/",
-    "updated_at": "2026-12-10T07:46:26Z",
+    "updated_at": "2026-12-11T00:52:42Z",
     "attempted": [
       "cubadivisas:ok"
     ],
