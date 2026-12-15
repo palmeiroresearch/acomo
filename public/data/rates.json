@@ -1,29 +1,29 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-14T17:46:40Z",
+  "generated_at": "2026-12-15T13:34:27Z",
   "informal": {
     "source": "cubadivisas",
     "label": "cubadivisas.com",
     "source_url": "https://cubadivisas.com/",
-    "updated_at": "2026-12-14T17:46:39Z",
+    "updated_at": "2026-12-15T13:34:27Z",
     "attempted": [
       "cubadivisas:ok"
     ],
     "rates": {
       "CAD": {
-        "cup": 634.55,
-        "change": -4.85,
-        "change_pct": -0.76
+        "cup": 634.71,
+        "change": -3.23,
+        "change_pct": -0.51
       },
       "CLA": {
-        "cup": 926.02,
-        "change": -0.67,
-        "change_pct": -0.07
+        "cup": 926.34,
+        "change": 0.24,
+        "change_pct": 0.03
       },
       "EUR": {
         "cup": 1010.0,
-        "change": 0.0,
-        "change_pct": null
+        "change": 10.0,
+        "change_pct": 1.0
       },
       "USD": {
         "cup": 970.0,
@@ -31,9 +31,9 @@
         "change_pct": null
       },
       "ZELLE": {
-        "cup": 994.41,
-        "change": -3.33,
-        "change_pct": -0.33
+        "cup": 1000.33,
+        "change": -3.17,
+        "change_pct": -0.32
       }
     }
   },
@@ -42,31 +42,31 @@
     "source_url": "https://www.bc.gob.cu/tasas-de-cambio",
     "label": "Banco Central de Cuba",
     "segment": "III",
-    "updated_at": "2026-12-14T00:00:00.000Z",
+    "updated_at": "2026-12-15T00:00:00.000Z",
     "rates": {
       "CAD": {
-        "cup": 641.79
+        "cup": 640.49
       },
       "CHF": {
-        "cup": 1069.05
+        "cup": 1066.47
       },
       "CNY": {
-        "cup": 138.0
+        "cup": 138.15
       },
       "EUR": {
-        "cup": 994.93
+        "cup": 993.82
       },
       "GBP": {
-        "cup": 1192.05
+        "cup": 1189.83
       },
       "MXN": {
-        "cup": 46.28
+        "cup": 46.62
       },
       "RUB": {
-        "cup": 11.14
+        "cup": 11.16
       },
       "USD": {
-        "cup": 922.0
+        "cup": 925.0
       }
     }
   }
