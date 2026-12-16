@@ -1,29 +1,29 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-15T13:34:27Z",
+  "generated_at": "2026-12-16T06:51:28Z",
   "informal": {
     "source": "cubadivisas",
     "label": "cubadivisas.com",
     "source_url": "https://cubadivisas.com/",
-    "updated_at": "2026-12-15T13:34:27Z",
+    "updated_at": "2026-12-16T06:51:28Z",
     "attempted": [
       "cubadivisas:ok"
     ],
     "rates": {
       "CAD": {
-        "cup": 634.71,
-        "change": -3.23,
-        "change_pct": -0.51
+        "cup": 633.13,
+        "change": -2.71,
+        "change_pct": -0.43
       },
       "CLA": {
-        "cup": 926.34,
-        "change": 0.24,
-        "change_pct": 0.03
+        "cup": 928.02,
+        "change": 1.96,
+        "change_pct": 0.21
       },
       "EUR": {
         "cup": 1010.0,
-        "change": 10.0,
-        "change_pct": 1.0
+        "change": 0.0,
+        "change_pct": null
       },
       "USD": {
         "cup": 970.0,
@@ -31,9 +31,9 @@
         "change_pct": null
       },
       "ZELLE": {
-        "cup": 1000.33,
-        "change": -3.17,
-        "change_pct": -0.32
+        "cup": 998.18,
+        "change": -4.24,
+        "change_pct": -0.42
       }
     }
   },
@@ -42,28 +42,28 @@
     "source_url": "https://www.bc.gob.cu/tasas-de-cambio",
     "label": "Banco Central de Cuba",
     "segment": "III",
-    "updated_at": "2026-12-15T00:00:00.000Z",
+    "updated_at": "2026-12-16T00:00:00.000Z",
     "rates": {
       "CAD": {
-        "cup": 640.49
+        "cup": 641.94
       },
       "CHF": {
-        "cup": 1066.47
+        "cup": 1064.38
       },
       "CNY": {
-        "cup": 138.15
+        "cup": 138.04
       },
       "EUR": {
-        "cup": 993.82
+        "cup": 993.91
       },
       "GBP": {
-        "cup": 1189.83
+        "cup": 1187.14
       },
       "MXN": {
-        "cup": 46.62
+        "cup": 46.53
       },
       "RUB": {
-        "cup": 11.16
+        "cup": 11.12
       },
       "USD": {
         "cup": 925.0
