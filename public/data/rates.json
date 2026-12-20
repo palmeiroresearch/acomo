@@ -1,24 +1,24 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-19T22:27:49Z",
+  "generated_at": "2026-12-20T01:17:07Z",
   "informal": {
     "source": "cubadivisas",
     "label": "cubadivisas.com",
     "source_url": "https://cubadivisas.com/",
-    "updated_at": "2026-12-19T22:27:48Z",
+    "updated_at": "2026-12-20T01:17:07Z",
     "attempted": [
       "cubadivisas:ok"
     ],
     "rates": {
       "CAD": {
-        "cup": 624.52,
-        "change": -1.51,
-        "change_pct": -0.24
+        "cup": 623.89,
+        "change": -1.31,
+        "change_pct": -0.21
       },
       "CLA": {
-        "cup": 949.01,
-        "change": -2.9,
-        "change_pct": -0.3
+        "cup": 939.15,
+        "change": -1.87,
+        "change_pct": -0.2
       },
       "EUR": {
         "cup": 1020.0,
@@ -31,9 +31,9 @@
         "change_pct": null
       },
       "ZELLE": {
-        "cup": 982.18,
-        "change": -1.31,
-        "change_pct": -0.13
+        "cup": 990.46,
+        "change": -3.77,
+        "change_pct": -0.38
       }
     }
   },
